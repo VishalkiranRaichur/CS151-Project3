@@ -97,6 +97,5 @@ Put your mp3 files here:
 If the files are missing, the app will not crash (it just won’t play music).
 
 ## 7. Demo Video Link
-Demo video (replace with your link):
-- `PASTE_YOUR_DEMO_VIDEO_LINK_HERE`
+https://youtu.be/gLCBjNOJNhU
 
