@@ -1,4 +1,4 @@
-# CS151 Project 3 (JavaFX Maven) – Blackjack + Snake
+#(JavaFX Maven) – Blackjack + Snake - CS151 Project 3 
 
 ## 1. Overview
 This is my CS151 Project 3 game application built with **JavaFX** using a **Maven** project.  
